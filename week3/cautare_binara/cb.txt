@@ -1,0 +1,15 @@
+1   100
+50  - 1 ghicire
+1   50
+25  - 2 ghicire
+25  50
+37  - 3 ghicire
+25  37
+31  - 4 ghicire
+25  31
+28  - 5 ghicire
+28  31
+29  - 6 ghicire
+29  31
+30  - 7 ghicire avem numarul
+
