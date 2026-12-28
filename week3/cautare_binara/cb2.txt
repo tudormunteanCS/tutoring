@@ -1,0 +1,23 @@
+1   100
+50  - 1 ghicire
+1   50
+25  - 2 ghicire
+25  50
+37  - 3 ghicire
+25  37
+31  - 4 ghicire
+31  37
+34  - 5 ghicire
+st 35
+dr 33
+
+divide et impera
+divizeaza si cucereste
+
+1-100 100 pasi
+log2 (100) = 6.66 = 7
+def func(int n)
+{
+    for 1 -> n
+        cnt ++ 
+} // O(n)

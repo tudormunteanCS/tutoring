@@ -1,0 +1,21 @@
+v = 64 25 12 22 11  la adresa Nera nr.11
+v[i] = 64 la adresa nera 11 ap 1
+v[j] = 25 la adresa nera 11 ap 2
+wrong_swap(v[i],v[j])
+-> functia se compileaza
+
+wrong_swap(a=64 la adresa USA, San frascisco, b = 25, la adresa Mexic)
+->
+a = 25 la adresa USA, b = 54 la Mexic
+se termina functia wrong_swap 
+a si b se distrug - nu mai exista variabile la adresele USA si Mexic
+
+la pasul 1.2
+v[i] = 64
+v[j] = 12
+
+wrong_swap(a=64 la adresa Los alkagense, San frascisco, b = 12, la adresa Cluj)
+->
+a = 25 la adresa USA, b = 54 la Mexic
+se termina functia wrong_swap 
+a si b se distrug - nu mai exista variabile la adresele USA si Mex

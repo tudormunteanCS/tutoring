@@ -18,6 +18,15 @@ void wrong_swap(int a, int b) { // parametri sunt primiti prin valoare -> se fac
     b = aux;
 }
 
+void func_a(int x){
+    int a = 10;
+}
+
+void func_b(int x){
+    int a = 10;
+
+}
+
 int main() {
     vector<int> v = {64, 25, 12, 22, 11};
     int n = v.size();
@@ -33,9 +42,9 @@ int main() {
         for (int j = i + 1; j < n; j++) {
             // daca nu sunt in ordine crescatoare, le interschimbam imediat
             if (v[i] > v[j]) {
-                custom_swap(v[i], v[j]);
+                wrong_swap(v[i], v[j]);
             }
-        }
+        } // O(n^2)
 
         // acum pe pozitia i se afla cel mai mic element ramas
         cout << "pasul " << i + 1 << ": ";
