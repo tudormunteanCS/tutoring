@@ -75,3 +75,7 @@ print(ionelCar.getBrandName(), ionelCar.getHorsePowers())
 
 ionelCar.setHorsePowers(-50)      # rejected by the setter
 print(ionelCar.getHorsePowers())  # still 90
+
+
+# tema
+# a Book class with a title and a number of pages, a Library class that stores books, and a method that returns the longest book.
